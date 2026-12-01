@@ -1,11 +1,11 @@
 metadata:
   h_index: 9
   i10_index: 9
-  last_updated: '2026-11-16'
-  total_citations: 493
+  last_updated: '2026-12-01'
+  total_citations: 505
 papers:
   T0DHr9QAAAAJ:2osOgNQ5qMEC:
-    citations: 181
+    citations: 184
     title: Electromyogram-based classification of hand and finger gestures using artificial neural networks
     year: '2021'
   T0DHr9QAAAAJ:4TOpqqG69KYC:
@@ -45,7 +45,7 @@ papers:
     title: 'Reading screening spirometry as a trajectory predicts incident airflow obstruction earlier: a landmark deep-learning analysis of 221,903 adults'
     year: '2026'
   T0DHr9QAAAAJ:Tyk-4Ss8FVUC:
-    citations: 64
+    citations: 67
     title: Multi-center validation of machine learning model for preoperative prediction of postoperative mortality
     year: '2022'
   T0DHr9QAAAAJ:ULOm3_A8WrAC:
@@ -80,8 +80,12 @@ papers:
     citations: 0
     title: 'Self-Supervised Contrastive Loss for Multimodal Emotion Recognition: Self-Supervision is All You Need'
     year: '2023'
+  T0DHr9QAAAAJ:ZeXyd9-uunAC:
+    citations: 0
+    title: Cholelithiasis and cholecystectomy show modest associations with incident type 2 diabetes and limited predictive value beyond metabolic risk factors
+    year: '2026'
   T0DHr9QAAAAJ:Zph67rFs4hoC:
-    citations: 3
+    citations: 4
     title: Deep learning-based stress detection from RR intervals in major depressive disorder, panic disorder, and healthy individuals
     year: '2025'
   T0DHr9QAAAAJ:aqlVkmm33-oC:
@@ -101,7 +105,7 @@ papers:
     title: Novel artificial intelligence-based technology to diagnose asthma using methacholine challenge tests
     year: '2023'
   T0DHr9QAAAAJ:hqOjcs7Dif8C:
-    citations: 61
+    citations: 66
     title: A novel deep learning algorithm for real-time prediction of clinical deterioration in the emergency department for a multimodal clinical decision support system
     year: '2024'
   T0DHr9QAAAAJ:qjMakFHDy7sC:
