@@ -57,15 +57,15 @@ layout: default
       <p class="selected-all"><a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>
     {% endif %}
 
-    <!-- Current research -->
+    <!-- Research themes -->
     {% if page.current_research %}
       <h2>
-        <a href="{{ '/projects/#current' | relative_url }}" style="color: inherit">Current Research</a>
+        <a href="{{ '/projects/' | relative_url }}" style="color: inherit">Research</a>
       </h2>
       {{ page.current_research }}
     {% endif %}
 
-    <!-- Beyond research: productization, startup, teaching -->
+    <!-- Beyond research: startup, teaching -->
     {% if page.beyond_research %}
       <h2>Beyond Research</h2>
       <p class="about-aside">{{ page.beyond_research }}</p>

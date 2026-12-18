@@ -20,18 +20,20 @@ profile:
 current_research: >
   <ul class="research-themes">
     <li>
-      <a href="/projects/longitudinal_lung_function/">Longitudinal pulmonary function</a>
-      <span>Doctoral research on reading repeated screening spirometry as a trajectory to anticipate airflow obstruction. Presented at the ERS International Congress 2026; not yet published.</span>
+      <a href="/projects/real_world_evaluation/">Evaluating models for continuous clinical use</a>
+      <span>Online simulation, alert burden, and lead-time reporting for models read repeatedly at the bedside — multicenter AKI validation in <em>npj Digital Medicine</em> (2026) and a NeurIPS 2026 workshop paper.</span>
     </li>
     <li>
-      <a href="/projects/continuous_monitoring_evaluation/">Evaluating continuously read clinical models</a>
-      <span>Minute-level intraoperative hypotension monitoring and multicenter cardiac arrest prediction. Manuscripts under review; one preprint.</span>
+      <a href="/projects/clinical_prediction/">Early warning in acute and critical care</a>
+      <span>Deep learning models for sepsis and cardiac arrest — a prospective sepsis validation, and a multicenter cardiac arrest validation under review.</span>
+    </li>
+    <li>
+      <a href="/projects/longitudinal_lung_function/">Respiratory health from longitudinal measurements</a>
+      <span>Repeated spirometry read as a trajectory to anticipate airflow obstruction (ERS 2026), and asthma diagnosis from the full methacholine challenge response.</span>
     </li>
   </ul>
 beyond_research: >
-  I contributed to a cardiac arrest early-warning system at AITRICS that was approved by Korea's MFDS
-  as an AI medical device, and I now lead product development of the AKI model toward the same approval.
-  In 2025 I co-founded <a href="https://breathyou.care">BreathYou</a>, a respiratory and allergy AI startup
+  In 2025 I co-founded <a href="https://breathyou.care">BreathYou</a>, a respiratory and allergy AI venture
   incorporated as BreathYou Co., Ltd. in August 2026. I also teach
   <a href="/teaching/"><em>Exercise and Digital Healthcare</em></a> at the University of Seoul.
 selected_papers: true # papers marked selected={true} in _bibliography/papers.bib, in the publications-page format
@@ -49,6 +51,6 @@ latest_posts:
   limit: 3
 ---
 
-<p class="research-headline">AI researcher in physiological and clinical time-series learning</p>
+<p class="research-headline">Machine learning for healthcare, from model development to clinical adoption</p>
 
-I develop and evaluate machine learning models for physiological signals and longitudinal clinical data. The work began with biosignals — EMG and ECG-derived RR intervals — and moved to electronic health records and repeated clinical measurements. The question that connects them: when data arrive as a sequence, how should a model learn from it, and how should it be evaluated where it will be used — at other hospitals, and read repeatedly as new measurements arrive rather than once per patient? My doctoral work at SAIHST is advised by Professor Byung-Jae Lee.
+I build machine learning models for clinical time series and evaluate them the way they will be used — across hospitals, and read repeatedly as new data arrive rather than once per patient. At AITRICS, I contributed to a cardiac arrest early-warning system approved by Korea's MFDS as an AI medical device, and I lead product development of an acute kidney injury model toward the same approval. My doctoral research at SAIHST, advised by Professor Byung-Jae Lee, reads repeated spirometry as a trajectory to anticipate airflow obstruction.

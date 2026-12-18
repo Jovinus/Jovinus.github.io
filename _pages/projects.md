@@ -2,22 +2,23 @@
 layout: page
 title: research
 permalink: /projects/
-description: Three research themes — physiological signal learning, clinical prediction, and real-world evaluation — followed by current work and earlier projects.
+description: Machine learning for healthcare, from model development to clinical adoption — three research themes, each stating what was built, where it is used or validated, and what comes next.
 nav: true
 nav_order: 2
 ---
 
-<!-- pages/projects.md — themes and current work render in full; older projects as a compact list -->
+<!-- pages/projects.md — themes and foundations render in full; older projects as a compact list -->
 
 <p class="pub-note">
   Jump to:
   <a href="#themes">Research Themes</a> &middot;
-  <a href="#current">Current Research</a> &middot;
-  <a href="#additional">Additional AI Research</a> &middot;
-  <a href="#earlier">Earlier Projects</a>
+  <a href="#foundations">Foundations</a> &middot;
+  <a href="#earlier">Earlier Projects</a> &middot;
+  <a href="#development">Development Projects</a>
 </p>
 
 <h2 id="themes">Research Themes</h2>
+<span id="current"></span>
 
 {% assign themes = site.projects | where: "category", "theme" | sort: "importance" %}
 {% for project in themes %}
@@ -28,11 +29,10 @@ nav_order: 2
 </section>
 {% endfor %}
 
-<h2 id="current">Current Research</h2>
-<p class="pub-note">Work in progress. Status is stated for each item; nothing here is a published journal article yet.</p>
+<h2 id="foundations">Foundations</h2>
 
-{% assign current = site.projects | where: "category", "current" | sort: "importance" %}
-{% for project in current %}
+{% assign foundations = site.projects | where: "category", "foundation" | sort: "importance" %}
+{% for project in foundations %}
 
 <section class="research-project" id="{{ project.slug }}">
   <h3><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
@@ -40,9 +40,7 @@ nav_order: 2
 </section>
 {% endfor %}
 
-<h2 id="additional">Additional AI Research</h2>
-
-<section class="research-project">
+<section class="research-project" id="additional">
   <h3>Multimodal Emotion Recognition from Speech and Text</h3>
   <p>
     Emotion recognition models that combine audio and text sequences, including a self-supervised contrastive loss. Published as short papers in the Korea Computer Congress proceedings (not journal articles):
@@ -67,12 +65,13 @@ nav_order: 2
   {% endfor %}
 </ul>
 
-<h3 class="pub-subsection">Engineering Projects</h3>
+<h2 id="development">Development Projects</h2>
+<p class="pub-note">Software development outside research.</p>
 
-{% assign engineering = site.projects | where: "category", "engineering" | sort: "importance" %}
+{% assign development = site.projects | where: "category", "development" | sort: "importance" %}
 
 <ul class="earlier-projects">
-  {% for project in engineering %}
+  {% for project in development %}
     <li>
       <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
       <div class="pub-note">{{ project.description }}</div>

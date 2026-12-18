@@ -7,10 +7,11 @@ first_name: Kyung Hyun
 last_name: Lee
 email: lkh256@gmail.com
 description: >
-  Personal homepage of Kyung Hyun Lee — AI researcher working on clinical
-  time-series deep learning, medical AI regulation, and respiratory digital health.
+  Personal homepage of Kyung Hyun Lee — machine learning for healthcare, from
+  model development to clinical adoption: clinical time-series models, evaluation
+  for continuous clinical use, and respiratory AI.
 footer_text: # extra text shown in the footer after the copyright line
-keywords: medical-ai, clinical-deep-learning, digital-health, respiratory-ai, samd, academic-website
+keywords: machine-learning-for-healthcare, clinical-machine-learning, clinical-time-series, model-evaluation, early-warning-systems, respiratory-ai, samd, academic-website
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 timezone: Asia/Seoul # render dates in KST so `+0900` news entries don't shift back a day under UTC

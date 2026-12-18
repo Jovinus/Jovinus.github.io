@@ -2,8 +2,12 @@
 layout: page
 title: Physiological Signal Learning
 description: Neural networks on EMG and ECG-derived RR intervals — gesture classification, age prediction, and stress detection — compared with handcrafted features and conventional classifiers.
-category: theme
+category: foundation
 importance: 1
+---
+
+**Where it started.** Undergraduate and master's work on learning directly from raw physiological signals — the starting point for the clinical time-series work in the [research themes](/projects/).
+
 ---
 
 **Research question.** Physiological signals are long, noisy, and vary between individuals. Can a model learn directly from raw or minimally processed signals, and how does it compare with established handcrafted features?
